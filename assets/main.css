@@ -1,0 +1,98 @@
+:root {
+    --white: hsl(0, 0%, 100%);
+    --green: hsl(75, 94%, 57%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+    
+    --paragraph-size: 14px;
+}
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-size: 14px;
+	font-family: "Inter", sans-serif;
+	background-color: var(--grey-900);
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.card {
+	background-color: var(--grey-800);
+	max-width: 350px;
+	width: 100%;
+	border-radius: 10px;
+	padding: 30px;
+}
+
+.card-img {
+	width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.card-info {
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	text-align: center;
+}
+
+.card-name {
+	color: var(--white);
+	font-size: clamp(22px, 2vw, 30px);
+	font-weight: 700;
+	margin-bottom: 3px;
+}
+
+.card-location {
+	color: var(--green);
+	font-size: clamp(15px, 1vw, 18px);
+	font-weight: 500;
+	margin-bottom: 12px;
+}
+
+.card-bio {
+	color: var(--white);
+	font-size: clamp(var(--paragraph-size) , 1vw, 16px);
+	font-weight: 400;
+	margin-bottom: 12px;
+}
+
+.card-buttons {
+	margin-top: 10px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+}
+
+
+.card-button {
+	background-color: var(--grey-700);
+	padding: 1em 2em;
+	width: 100%;
+	text-align: center;
+	border-radius: 0.45rem;
+	color: var(--white);
+	text-decoration: none;
+}
+
+.card-button:hover {
+	background-color: var(--green);
+	color: var(--grey-800);
+	transition: all 0.3s ease;
+}
