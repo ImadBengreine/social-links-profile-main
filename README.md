@@ -30,7 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [https://yourusername.github.io/social-links-profile/](https://yourusername.github.io/social-links-profile/)
+- Solution URL: [https://github.com/ImadBengreine/social-links-profile-main.git](https://github.com/ImadBengreine/social-links-profile-main.git)
+- Live Site URL: [https://imadbengreine.github.io/social-links-profile-main/](https://imadbengreine.github.io/social-links-profile-main/)
 
 ## My process
 
